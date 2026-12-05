@@ -1,4 +1,4 @@
-# edwinvanders GitHub Pages site
+# edwinvanders GitHub Pages
 
 I am presently located in the city of Saskatoon, situated in the province of Saskatchewan in the Canadian Prairies. 
 
